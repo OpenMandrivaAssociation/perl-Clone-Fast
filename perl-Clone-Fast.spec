@@ -3,11 +3,11 @@
 
 Name:		perl-%{upstream_name}
 Version:	0.97
-Release:	5
+Release:	6
 Summary:	Natively copying Perl data structures
 License:	GPL+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/Clone-Fast
+Url:		https://metacpan.org/dist/Clone-Fast
 Source0:	https://cpan.metacpan.org/authors/id/W/WA/WAZZUTEKE/Clone-Fast-%{version}.tar.gz
 
 BuildRequires:	make
